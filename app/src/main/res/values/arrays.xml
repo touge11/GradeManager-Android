@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 学期选项，供成绩编辑页 Spinner 使用 -->
+    <string-array name="semester_array">
+        <item>2024-2025-1</item>
+        <item>2024-2025-2</item>
+        <item>2025-2026-1</item>
+        <item>2025-2026-2</item>
+    </string-array>
+
+    <string-array name="major_array">
+        <item>计算机科学与技术</item>
+        <item>软件工程</item>
+        <item>数据科学与大数据技术</item>
+        <item>信息管理与信息系统</item>
+        <item>网络工程</item>
+    </string-array>
+</resources>
