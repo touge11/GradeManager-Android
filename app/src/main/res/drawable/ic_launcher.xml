@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 书本底形 -->
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M8,10h14c2,0 3,1 3,3v25c0,-2 -1,-3 -3,-3H8z" />
+    <path
+        android:fillColor="#FF3700B3"
+        android:pathData="M40,10H26c-2,0 -3,1 -3,3v25c0,-2 1,-3 3,-3h14z" />
+    <!-- 成绩"A"字样简化为中间的对勾 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,24l3,3 6,-7 2,2 -8,9 -5,-5z" />
+</vector>
